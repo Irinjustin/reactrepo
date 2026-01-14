@@ -24,6 +24,15 @@ pipeline {
                 bat 'npm run build'
             }
         }
+
+           stage('Debug Workspace') {
+    steps {
+        bat 'echo Current directory:'
+        bat 'cd'
+        bat 'echo Files in workspace:'
+        bat 'dir'
+    }
+}
     }
 
     post {
